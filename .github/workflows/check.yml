@@ -1,0 +1,39 @@
+name: Check site
+
+# Validates the data and the owner's standing rules, tests the core functions, checks that
+# sources.html and llms.txt are current, and smoke-tests every view in a real browser.
+# GitHub Pages builds and publishes the site from the branch; there is no build step.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Data, lineage, superpowers, threads — and Sources & Further Reading is the last page
+        run: node tools/check.js
+
+      - name: Core functions
+        run: node tools/test.js
+
+      - name: sources.html and llms.txt are current
+        run: node tools/build.js --check
+
+      - name: Install Playwright and Chromium
+        run: npm install --no-save playwright@1 && npx playwright install --with-deps chromium
+
+      - name: Every view and tab works in a browser, on a laptop and a phone
+        run: node tools/smoke.js
