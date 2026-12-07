@@ -76,6 +76,7 @@ ${list.map(r => `      <li><a href="${esc(r[0])}" rel="noopener"><b>${esc(r[1])}
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sources & Further Reading — AI Timeline</title>
+  <meta name="claude:search" content="The sources behind the AI Timeline: each of ${events.length} moments linked to the paper, announcement or law it was checked against, grouped by dimension, plus general references, books and similar timeline projects. A bibliography and reference list.">
   <meta name="description" content="Every source behind the AI Timeline: ${events.length} moments, each linked to the paper, announcement, law or record it was checked against, plus general references and similar projects.">
   <meta name="theme-color" content="#0b1020">
   ${favicon}
