@@ -78,6 +78,16 @@ ${list.map(r => `      <li><a href="${esc(r[0])}" rel="noopener"><b>${esc(r[1])}
   <title>Sources & Further Reading — AI Timeline</title>
   <meta name="claude:search" content="The sources behind the AI Timeline: each of ${events.length} moments linked to the paper, announcement or law it was checked against, grouped by dimension, plus general references, books and similar timeline projects. A bibliography and reference list.">
   <meta name="description" content="Every source behind the AI Timeline: ${events.length} moments, each linked to the paper, announcement, law or record it was checked against, plus general references and similar projects.">
+  <meta property="og:title" content="Sources behind the AI Timeline">
+  <link rel="canonical" href="https://divine-benevolence.github.io/timeline/sources.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Karamjot Singh">
+  <meta property="og:url" content="https://divine-benevolence.github.io/timeline/sources.html">
+  <meta property="og:image" content="https://divine-benevolence.github.io/timeline/assets/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="author" content="Karamjot Singh">
   <meta name="theme-color" content="#0b1020">
   ${favicon}
   ${prePaint}
@@ -118,6 +128,7 @@ ${dimSections}
   <div class="scrim" id="scrim" hidden></div>
   ${prefsPop}
   <script src="assets/js/tl-prefs.js"></script>
+  <script src="assets/js/footbar.js" defer></script>
 </body>
 </html>
 `;
