@@ -112,6 +112,7 @@ ${list.map(r => `      <li><a href="${esc(r[0])}" rel="noopener"><b>${esc(r[1])}
 ${general}
 ${dimSections}
     <p class="lede" style="margin-top:40px">Found a wrong date or a missing moment? Each event lives in one data file in <code>assets/data/</code>; see the README for how to add one.</p>
+    <footer><p><a class="fb-btn" href="https://github.com/divine-benevolence/timeline/issues/new?title=Feedback%3A%20AI%20Timeline%2C%20Sources&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/timeline/sources.html%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Give feedback on this page</a></p></footer>
   </main>
 
   <div class="scrim" id="scrim" hidden></div>
